@@ -11,7 +11,7 @@
 
       <!-- Logo (mobile) -->
       <Link :href="route('home')" class="topbar-logo">
-        <img src="/logo_tf_v2.svg" alt="Firts" class="topbar-logo-img" />
+		<img :src="logoUrl" alt="Firts" class="topbar-logo-img" />
         <span class="topbar-logo-text">Firts</span>
       </Link>
 
@@ -156,7 +156,7 @@
 
         <!-- Logo en sidebar -->
         <Link :href="route('home')" class="sidebar-logo" @click="sidebarOpen = false">
-          <img src="/logo_tf_v2.svg" alt="Firts" class="sidebar-logo-img" />
+          <img :src="logoUrl" alt="Firts" class="sidebar-logo-img" />
           <span class="sidebar-logo-text">Firts</span>
         </Link>
 
@@ -277,6 +277,7 @@
 </template>
 
 <script setup>
+import logoUrl from '@/../images/logo_tf_v2.svg';
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { Link, router, usePage } from '@inertiajs/vue3'
 import { useTema } from '@/composables/useTema'
